@@ -17,5 +17,15 @@
 16. create `app` folder
 17. inside `app` folder, create `main.ts` file according to quick start
 18. also create `app.component.ts` file according to quick start
+19. run `npm start` to bring the app up
 
+note: browser sync comes with lite server, default port is 3000
+
+Hook ui project to original solution exchange:
+
+1. Modify `.ignore` file in exchange solution - add the following 
+    `src/ui/app/**/*.js`
+    `src/ui/app/**/*.map`
+    `src/ui/typings/`
+2.
 
