@@ -27,5 +27,5 @@ Hook ui project to original solution exchange:
     `src/ui/app/**/*.js`
     `src/ui/app/**/*.map`
     `src/ui/typings/`
-2.
+2. Add `config.ts` file to configure base uri
 
