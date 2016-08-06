@@ -40,7 +40,9 @@ Hook ui project to original solution exchange:
     c. reference base uri in ui service.
     The following commit is doing the job above:
     https://github.com/sifeij/exchange/commit/230f10feff7c050185c37487e8dcdb3c79c7f4f4#diff-eeae75ff3e294593650a13cabc96c26c
-4. add bootstrap in style sheet and calling service from a component:
+4. add bootstrap in `styles.css` and calling service from a component:
+    `@import "node_modules/bootstrap/dist/css/bootstrap.css"`
+    The following commit is doing the job above:
     https://github.com/sifeij/exchange/commit/8127b30458174e5be26d913bb7a0a33f41fe2d22
 
     
