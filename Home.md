@@ -44,6 +44,9 @@ Hook ui project to original solution exchange:
     `@import "node_modules/bootstrap/dist/css/bootstrap.css"`
     The following commit is doing the job above:
     https://github.com/sifeij/exchange/commit/8127b30458174e5be26d913bb7a0a33f41fe2d22
+5. to use bootstrap collapsible navbar, we need to install jquery:
+    a. run `typings install dt~jquery --global --save` - it will add jquery to `typing.json`
+    b. add `jquery.min.js` and `bootstrap.min.js` script files in `index.html` page
 
     
 
